@@ -46,6 +46,21 @@ cd connect-4-ai-game
 mvn javafx:run
 ```
 
+Alternatively, download the project as a ZIP: on the repository page, click **Code → Download ZIP**, unzip the downloaded file, open a terminal in the unzipped folder, and run:
+
+```bash
+mvn javafx:run
+```
+
+## How to Play
+
+1. Click a column to drop your blue disc into that column.
+2. The AI then makes its move with a green disc.
+3. Take turns dropping discs. The first player to connect four discs horizontally, vertically, or diagonally wins.
+4. Use **Hint** if you would like the game to suggest a move.
+5. Use **Undo** to take back a move.
+6. Check the scoreboard to see games played, wins, draws, losses, and best (fewest) moves.
+
 ## Improvements in This Version
 
 This version builds on the base project below and adds, among other changes:
@@ -58,6 +73,6 @@ This version builds on the base project below and adds, among other changes:
 
 ## Credit and Licence
 
-This project is based on the open-source Connect Four game by **Gayanuka Bulegoda / lk.ijse DEP** (original repository: https://github.com/gayanukabulegoda/connect-4-game), which is credited here as the base project. The original package structure (`lk.ijse.dep`) is retained.
+This project is based on the open-source Connect Four game by **Gayanuka Bulegoda / lk.ijse DEP** (original repository: https://github.com/sanjaygayanuka/connect-4-game-assignment).
 
 Licensed under the MIT License — see [LICENSE](LICENSE). The original copyright notice is retained as required by the licence.
