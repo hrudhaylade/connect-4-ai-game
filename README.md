@@ -61,6 +61,15 @@ mvn javafx:run
 5. Use **Undo** to take back a move.
 6. Check the scoreboard to see games played, wins, draws, losses, and best (fewest) moves.
 
+## Game Rules
+
+- The board has **6 rows and 7 columns**.
+- Players take **alternate turns**, dropping **one disc per turn** into a chosen column.
+- A dropped disc **falls to the lowest empty space** in that column.
+- Choosing a **full column is invalid** — pick a different column.
+- The first player to **connect four discs in any direction** — horizontally, vertically, or diagonally — **wins**.
+- If the **board fills up with no winner**, the game is a **draw**.
+
 ## Improvements in This Version
 
 This version builds on the base project below and adds, among other changes:
