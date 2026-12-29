@@ -1,0 +1,9 @@
+target/
+bin/
+.gradle/
+.settings/
+.classpath
+.project
+*.class
+scorecard.csv
+connect4-scorecard.csv
